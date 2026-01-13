@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1768301049063,
+    "name": "Bharathi",
+    "email": "bharathi2004kdm@gmail.com",
+    "message": "explain the lucky biryani project",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "timestamp": "2026-01-13T10:44:09.063Z",
+    "status": "unread"
+  },
+  {
+    "id": 1768307214356,
+    "name": "santhosh",
+    "email": "santhosh2004@gmail.com",
+    "message": "explain the project",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "timestamp": "2026-01-13T12:26:54.356Z",
+    "status": "unread"
+  },
+  {
+    "id": 1768308369146,
+    "name": "varshini",
+    "email": "varshiniveeramani07@gmail.com",
+    "message": "explain the project",
+    "ip": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36",
+    "timestamp": "2026-01-13T12:46:09.146Z",
+    "status": "unread"
+  }
+]
