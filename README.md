@@ -69,6 +69,22 @@ I specialize in building **scalable, user-friendly web applications** and enjoy 
 
 > Screenshots of all sections (Home, About, Projects, Skills, Education, Certifications, Resume, Contact) are included to showcase the UI and user experience.
 
+<img width="2248" height="1680" alt="Image" src="https://github.com/user-attachments/assets/e4bc255f-fcdb-4a7f-ab43-09ee25373171" />
+
+<img width="2248" height="2504" alt="Image" src="https://github.com/user-attachments/assets/42e26c7f-24be-4dc1-9f50-5c67b3bf2c13" />
+
+<img width="2248" height="2564" alt="Image" src="https://github.com/user-attachments/assets/011630bc-7e65-4882-b68b-b342b9c6afe3" />
+
+<img width="2248" height="2642" alt="Image" src="https://github.com/user-attachments/assets/661f2475-2234-406b-9b8e-45ca7a4955a8" />
+
+<img width="2248" height="2342" alt="Image" src="https://github.com/user-attachments/assets/d2f8e700-bcf9-44fe-9cf9-18339428343d" />
+
+<img width="2248" height="2102" alt="Image" src="https://github.com/user-attachments/assets/c01e91ee-6cc6-463f-ace3-696d2fc4ba3b" />
+
+<img width="2248" height="2078" alt="Image" src="https://github.com/user-attachments/assets/9ffa1a3c-6e49-4553-868c-e23ac99056f8" />
+
+<img width="2248" height="2102" alt="Image" src="https://github.com/user-attachments/assets/6d930047-9168-4ce4-9da6-947294737e79" />
+
 ---
 
 ## 📊 Projects Highlighted
