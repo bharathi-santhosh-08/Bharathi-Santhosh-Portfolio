@@ -1,73 +1,120 @@
-# Welcome to your Lovable project
+# 🚀 Bharathi Santhosh – Portfolio Website
 
-## Project info
+A modern, responsive **personal portfolio website** showcasing my skills, projects, experience, certifications, and contact information. Built with a clean UI, smooth animations, and an interactive user experience.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 👨‍💻 About Me
 
-There are several ways of editing your application.
+Hi, I’m **Bharathi Santhosh**, a **Python Full-Stack Developer & Software Trainer** with **1.5+ years of experience** in software development and training.
 
-**Use Lovable**
+I specialize in building **scalable, user-friendly web applications** and enjoy transforming ideas into real-world solutions. As a trainer, I focus on hands-on, project-based learning to help students gain industry-ready skills.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+📍 Tamil Nadu, India  
+🎓 B.Sc Computer Science  
+👨‍🏫 100+ Students Trained  
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## ✨ Features
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+- Modern and responsive UI design
+- Smooth animations and transitions
+- Interactive project showcase
+- Skills visualization with progress indicators
+- Resume download & view option
+- Certifications and education timeline
+- Contact form with direct communication
+- Social media & coding profile links
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## 🛠 Tech Stack
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
+### Frontend
+- React.js
 - TypeScript
-- React
-- shadcn-ui
 - Tailwind CSS
+- JavaScript
+- HTML5 & CSS3
 
-## How can I deploy this project?
+### Backend / Skills Highlighted
+- Python
+- Django
+- MySQL
+- AWS / Cloud (Basics)
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+### Tools
+- VS Code
+- PyCharm
+- MySQL Workbench
+- Git & GitHub
 
-## Can I connect a custom domain to my Lovable project?
+---
 
-Yes, you can!
+## 📂 Portfolio Sections
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+- **Home** – Introduction & quick actions  
+- **About Me** – Professional summary & background  
+- **Projects** – Real-world and practice projects  
+- **Skills** – Frontend, backend, and tools  
+- **Education** – Academic background  
+- **Certifications** – Professional courses & diplomas  
+- **Resume** – View & download resume  
+- **Contact** – Get in touch easily  
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+---
+
+## 📸 Screenshots
+
+> Screenshots of all sections (Home, About, Projects, Skills, Education, Certifications, Resume, Contact) are included to showcase the UI and user experience.
+
+---
+
+## 📊 Projects Highlighted
+
+- Lucky Biryani Website  
+- iPhone UI Website  
+- Smartshop Dashboard  
+- Online Hospital Appointment Booking System  
+- Online Food Ordering System  
+- Blog Website  
+
+---
+
+## 📈 Stats
+
+- 🕒 1.5+ Years Experience  
+- 💻 10+ Projects Completed  
+- 👨‍🎓 100+ Students Trained  
+- ⚙️ 12+ Technologies Used  
+
+---
+
+## 📬 Contact
+
+- 📞 Phone: 9123505961  
+- 📧 Email: bharathi2004kdm@gmail.com  
+- 📍 Location: Kollidam, Mayiladuthurai, Tamil Nadu, India  
+
+---
+
+## 🔗 Social Links
+
+- GitHub
+- LinkedIn
+- Instagram
+- Facebook
+
+*(Links available on the portfolio website)*
+
+---
+
+## 📝 License
+
+This project is open-source and available under the **MIT License**.
+
+---
+
+### ⭐ If you like this portfolio, feel free to star the repository!
+
